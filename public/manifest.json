@@ -1,0 +1,25 @@
+{
+  "name": "RUNWAY",
+  "short_name": "RUNWAY",
+  "description": "Nutrition & height tracker for teenage athletes who are bulking",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#F6F6F1",
+  "background_color": "#F6F6F1",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%23F6F6F1' width='192' height='192'/><text x='96' y='140' font-size='120' font-weight='900' font-family='Arial' text-anchor='middle' fill='%2316170F'>R</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect fill='%23F6F6F1' width='512' height='512'/><text x='256' y='380' font-size='320' font-weight='900' font-family='Arial' text-anchor='middle' fill='%2316170F'>R</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
